@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020"><meta name="description" content="DestiFlow by DESTIQORA — a personal sound space for relaxation, focus and mindful moments.">
+  <title>DestiFlow — Find Your Calm</title>
+  <link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home"><span class="brand-mark"><i></i><i></i><i></i></span><span><b>DestiFlow</b><small>BY DESTIQORA</small></span></a>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="home"><span>⌂</span> Home</button>
+        <button class="nav-item" data-view="explore"><span>◈</span> Explore sounds</button>
+        <button class="nav-item" data-view="frequency"><span>∿</span> Frequency studio <em class="lock-dot" data-lock="frequency">PRO</em></button>
+        <button class="nav-item" data-view="mixer"><span>≋</span> Sound mixer <em class="lock-dot" data-lock="mixer">PRO</em></button>
+        <button class="nav-item" data-view="sleep"><span>☾</span> Sleep studio <em class="lock-dot" data-lock="sleep">PRO</em></button>
+        <button class="nav-item" data-view="focus"><span>◎</span> Focus studio</button>
+        <button class="nav-item" data-view="meditation"><span>✧</span> Meditation <em class="lock-dot" data-lock="meditation">PRO</em></button>
+        <button class="nav-item" data-view="library"><span>♡</span> My library</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="mini-note"><span class="pulse"></span><span>Make space for calm.</span></div><small>© 2026 DESTIQORA</small></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-brand" data-view="home">DestiFlow <small>BY DESTIQORA</small></button><div class="topbar-spacer"></div><button id="themeToggle" class="icon-button" aria-label="Toggle theme">◐</button><button id="accountButton" class="account-button">Sign in</button></header>
+      <div id="viewRoot" class="view-root" aria-live="polite"></div>
+    </main>
+  </div>
+  <nav class="mobile-nav" aria-label="Mobile navigation"><button data-view="home" class="active">⌂<small>Home</small></button><button data-view="explore">◈<small>Explore</small></button><button data-view="frequency">∿<small>Studio</small></button><button data-view="library">♡<small>Library</small></button></nav>
+  <section id="playerDock" class="player-dock hidden" aria-label="Audio player"><div class="now-playing"><div class="track-art">♫</div><div><b id="playerTitle">Nothing playing</b><small id="playerSubtitle">Choose a sound to begin</small></div></div><div class="player-controls"><button id="playerPlay" class="play-button" aria-label="Play or pause">▶</button><button id="playerStop" class="icon-button" aria-label="Stop">■</button></div><div class="player-volume"><span>VOL</span><input id="masterVolume" type="range" min="0" max="100" value="28" aria-label="Master volume"><b id="volumeValue">28%</b></div><div class="player-wave" id="playerWave"></div></section>
+  <div id="modalRoot"></div><div id="toast" class="toast" role="status"></div>
+  <script type="module" src="js/app.js"></script>
+</body></html>
